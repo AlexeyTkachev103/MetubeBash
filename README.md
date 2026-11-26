@@ -11,4 +11,4 @@ Just make privilege  and run the command
 chmod +x ./start.sh
 ./start sh
 ```
-Thanks to (alexta69)[https://github.com/alexta69/metube] and (yt-dlp)[https://github.com/yt-dlp/yt-dlp] for use this great project!
+Thanks to [alexta69](https://github.com/alexta69/metube) and [yt-dlp](https://github.com/yt-dlp/yt-dlp) for use this great project!
